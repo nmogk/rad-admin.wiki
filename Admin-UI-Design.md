@@ -25,7 +25,9 @@ A banner across the top underneath the toolbar saying
 
 ## References
 
-The References adminsitration page will share the most commonality with the RAD user interface, since references are the main focus of both.
+![References Page](https://github.com/user-attachments/assets/ad65cffd-19fb-4890-aa52-1fd7ae03883f)
+
+The References administration page will share the most commonality with the RAD user interface, since references are the main focus of both.
 The Download Results button will be replaced by "Add current references to campaign."
 
 The operations menu, rather than the user facing options, will consist of:
@@ -87,13 +89,21 @@ The Website administration page will feature a set of miscellaneous tools, rathe
 * Edit data schema
 
 ## Users
+
+![Users Page](https://github.com/user-attachments/assets/9136feef-7d1f-475b-8905-09936c082bf7)
+
 	
 ## Modals
 ### Profile
 
+![Profile Page](https://github.com/user-attachments/assets/665afd9c-01bb-49d0-8abf-b358f0dcff8a)
+
 Profile menu will have a log out button, which will redirect back to user interface after log out, and a modal page for editing your user information such as editing password, email, name etc.
 		
 ### Edit/Create Reference
+
+![Add Reference Modal](https://github.com/user-attachments/assets/e2ed9e75-0e97-41da-923a-866263acb3dc)
+
 Modal dialogue with all available entry fields, blank for create, populated with current content for edit.
 	Uses date picker to force ISO 8601 formatting in database, calculates year automatically.
 
