@@ -2,8 +2,8 @@ Manually adding references and sources from Access Database
 
 
 ### Necessary command line utilities:
-xml2json - https://github.com/hay/xml2json/blob/master/xml2json.py
-jq - https://stedolan.github.io/jq/
+* xml2json - https://github.com/hay/xml2json/blob/master/xml2json.py
+* jq - https://stedolan.github.io/jq/
 
 
 Note: this procedure uses pipes. Only the functional command is given, as applicable. It is assumed the user knows how to pipe a file into a command and output a new file. Commands which require a file as an argument show a placeholder.
@@ -24,10 +24,11 @@ Note: this procedure uses pipes. Only the functional command is given, as applic
 
 	`xml2json.py -t xml2json <dbfile1>.xml --strip_text | less`
 
--If there are problems, xml2json will output: `cElementTree.ParseError: not well-formed (invalid token): line {n}, column {x}`
+* If there are problems, xml2json will output: `cElementTree.ParseError: not well-formed (invalid token): line {n}, column {x}`
 
-	vim <dbfile>.xml -> :<n> -> x(delete) -> ZZ
-	(to find control characters Ctrl-V Ctrl-{})
+`vim <dbfile>.xml -> :<n> -> x(delete) -> ZZ`
+
+(to find control characters `Ctrl-V Ctrl-{}`)
 
 3. Delete unused fields (this can alternately be done in the Access export or key manipulation section)
 
