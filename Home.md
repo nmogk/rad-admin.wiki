@@ -17,3 +17,5 @@ Welcome to the rad-admin wiki!
 [[https://weblog.west-wind.com/posts/2014/jan/06/javascript-json-date-parsing-and-real-dates]]
 
 [[https://www.linux.com/learn/how-backup-files-linux-rsync-command-li]]
+
+[[https://dropbox.tech/security/zxcvbn-realistic-password-strength-estimation]]
