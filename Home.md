@@ -5,6 +5,8 @@ Welcome to the rad-admin wiki!
 
 [[Use Cases]]
 
+[SOLR Architecture v2.pdf](https://github.com/user-attachments/files/21011257/SOLR.Architecture.v2.pdf)
+
 ## Data processing and server admin recipes:
 [[Manually Inputting Reference Data from MS Access]]
 
